@@ -1,6 +1,6 @@
 module sigs.k8s.io/karpenter
 
-go 1.23.2
+go 1.25
 
 require (
 	github.com/Pallinder/go-randomdata v1.2.0
@@ -9,7 +9,7 @@ require (
 	github.com/docker/docker v27.4.0+incompatible
 	github.com/go-logr/logr v1.4.2
 	github.com/imdario/mergo v0.3.16
-	github.com/klauspost/compress v1.17.9 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/mitchellh/hashstructure/v2 v2.0.2
 	github.com/onsi/ginkgo/v2 v2.22.0
 	github.com/onsi/gomega v1.36.0
